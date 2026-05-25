@@ -8,6 +8,7 @@ React Native (Expo) + Spring Boot 3.5. Monorepo, 3-person team, heavy AI collabo
 - [Architecture](Architecture) — DDD, bounded contexts, project structure
 - [Deployments](Deployments) — Environments, pipelines, triggers
 - [Development Workflow](Development-Workflow) — Spec-first, branching, AI agents, PRs
+- [Setup script](https://github.com/guilherme-andrade/polyglot-ai/blob/main/scripts/setup.sh) — one-command dev environment setup
 
 ## Reference (in repo)
 

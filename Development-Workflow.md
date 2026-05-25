@@ -81,6 +81,15 @@ Failing hooks block the commit. Fix the issue and try again.
 
 ## Getting started
 
+First-time setup:
+
+```bash
+./scripts/setup.sh            # Install all dependencies
+./scripts/verify.sh           # Verify everything is ready
+```
+
+Daily development:
+
 ```bash
 # Server
 cd server
